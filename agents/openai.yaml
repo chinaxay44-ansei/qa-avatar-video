@@ -1,0 +1,4 @@
+interface:
+  display_name: "一问一答数字人视频"
+  short_description: "从文案到成片，分角色配音、生成提问静音版、还原双人对话并剪辑包装"
+  default_prompt: "请用 $qa-avatar-video 先展示流程图，再带我把这段文案做成画外提问、画内回答的数字人视频。"
